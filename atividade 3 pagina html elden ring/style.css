@@ -1,0 +1,237 @@
+/* ESTILO GERAL */
+
+body {
+
+    background-color: #111111;
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    margin: 0px;
+}
+
+/* AGRUPAMENTO DE TAGS */
+
+h1, h2 {
+
+    color: gold;
+
+    font-family: 'Cinzel', serif;
+}
+
+/* HEADER */
+
+header {
+
+    text-align: center;
+
+    padding: 20px;
+
+    background-color: black;
+}
+
+/* TÍTULOS */
+
+h1 {
+
+    font-size: 45px;
+}
+
+h2 {
+
+    font-size: 30px;
+
+    text-decoration: underline;
+}
+
+/* SUBTÍTULO */
+
+.subtitulo {
+
+    text-align: center;
+
+    font-size: 20px;
+}
+
+/* PARÁGRAFOS */
+
+p {
+
+    font-size: 20px;
+
+    margin: 15px;
+
+    text-align: justify;
+}
+
+/* ID */
+
+#topo {
+
+    color: orange;
+}
+
+/* GRID */
+
+.container-cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+/* CARDS */
+
+.boss-card {
+
+    padding: 20px;
+
+    margin: 30px;
+
+    border-style: solid;
+
+    border-width: 3px;
+
+    border-color: darkred;
+
+    background-color: #1f1f1f;
+
+    text-align: center;
+
+    animation-name: aparecer;
+
+    animation-duration: 2s;
+}
+
+/* IMAGENS */
+
+img {
+
+    width: 80%;
+
+    max-width: 800px;
+
+    border-style: solid;
+
+    border-width: 4px;
+
+    border-color: gold;
+
+    margin: 15px;
+}
+
+/* LISTAS */
+
+.ranking {
+
+    list-style-type: none;
+}
+
+.lista ul {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    list-style-type: square;
+}
+
+/* LINKS */
+
+.links {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+}
+
+.links a {
+
+    color: cyan;
+
+    font-size: 20px;
+}
+
+.gameplay a {
+    text-align: center;
+
+    color: orange;
+
+    font-size: 20px;
+}
+
+/* HOVER */
+
+.boss-card:hover {
+
+    transform: scale(1.03);
+
+    transition: 0.3s;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes aparecer {
+
+    from {
+
+        opacity: 0;
+    }
+
+    to {
+
+        opacity: 1;
+    }
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+
+    .container-cards {
+
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+
+        font-size: 30px;
+    }
+}
+
+/* FOOTER */
+
+footer {
+
+    border-style: solid;
+
+    border-width: 3px 0px 0px 0px;
+
+    border-color: gold;
+
+    padding: 20px;
+
+    margin-top: 30px;
+
+    text-align: center;
+
+    background-color: black;
+}
+/* CENTRALIZAR TÍTULOS DAS SECTIONS */
+
+.lista h2,
+.gameplay h2 {
+
+    text-align: center;
+}
+.gameplay {
+
+    text-align: center;
+}
